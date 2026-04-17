@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+    href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Days+One&display=swap"
+    rel="stylesheet">
+<link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <title>Document</title>
+</head>
+<body class="bg-black scrollspy-example" data-bs-spy="scroll" data-bs-target="#navbar"
+    data-bs-root-margin="0px 0px -40%" data-bs-smooth-scroll="true" tabindex="0">
+
+            <nav class="navbar bg-dark navbar-expand-lg bg-black border-bottom border-dark   py-3 fixed-top " id="navbar">
+                <div class="container ">
+                    <a class="navbar-brand  " href="#home"><i class="fa-solid fa-gamepad""></i> GameArena</a>
+                    <button class="navbar-toggler border-0 " type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+                        aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                        
+                        <i class="fa-solid fa-bars navbar-toggler-icon d-flex justify-content-center align-content-center" "></i>
+                    </button>
+                    <div class="offcanvas offcanvas-top h-75" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+                        <div class="offcanvas-header">
+                            <h5 class="offcanvas-title" id="offcanvasNavbarLabel"><a class="navbar-brand  " href="#home"><i class="fa-solid fa-gamepad""></i> GameArena</a></h5>
+                            <button class="btn-close bg-transparent shadow-none me-5 pe-2 fs-4" data-bs-dismiss="offcanvas" aria-label="Close">
+                                <i class="fa-solid fa-bars  navbar-toggler-icon d-flex justify-content-center align-content-center" "></i>
+                            </button>
+                        </div>
+                        <div class="offcanvas-body class="p-5  w-75">
+                            <ul class="navbar-nav justify-content-start   p-2 custom-border flex-grow-1 pe-3">
+                                <li class="nav-item">
+                                    <a class="nav-link active " aria-current="page" href="#home">Home</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#our-games">OUR GAMES</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#what-we-do">What We Do</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#our-team">Our Team</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#contact">Contact Us</a>
+                                </li>
+                            
+                            </ul>
+                            <ul class="navbar-nav justify-content-end  p-2  flex-grow-1 pe-3">
+                            
+                                <li class="nav-item">
+                                    <a class="nav-link " aria-current="page" href="">
+                                    <i class="fa-regular fa-bell" style="color: #fff;"></i>            
+                                    <span class="d-lg-none d-md-inline">Notifications</span>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link " aria-current="page" href="">
+                                        <i class="fa-regular fa-message" style="color:#fff;"></i>
+                                        <span class="d-lg-none d-md-inline">Messages</span>
+                                    </a>
+                                </li>
+                                <li class="nav-item ">
+                                    <a class="click-btn btn-style501 p-3 align-self-start w-100 w-md-auto" href="#">
+                                        SignUp
+                                    </a>
+                                
+                                </li>
+                            
+                            </ul>
+                    
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+              
+                <header class="pt-4" >
+                    <div class="container min-vh-100 d-flex align-items-center" id="home">
+                        <div class="row w-100 align-items-center g-4">
+                
+                         
+                            <div class="header-main col-12 col-lg-6 text-center text-lg-start">
+                                <h2 class="fw-bold mb-3">
+                                    THE ULTIMATE <br>
+                                    <span>GAMING</span><br>
+                                    EXPERIENCE
+                                </h2>
+                
+                                <p class="lead mb-4">
+                                    Join millions of gamers worldwide in the most competitive eSports tournaments.
+                                    Experience next-level gaming with cutting-edge technology and endless possibilities.
+                                </p>
+                
+                                <div class="d-flex gap-3 justify-content-center justify-content-lg-start">
+                                    <button class="btn start px-4 py-3 bg-limon fw-bold">
+                                        Start Gaming Now
+                                    </button>
+                
+                                    <button class="btn tour px-4 py-3 bg-transparent color-limon fw-bold border-limon">
+                                        Watch Tournaments
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="header-side col-12 col-lg-6 position-relative">
+                
+                                <div class="header-img rounded-4 h-100 overflow-hidden">
+                                    <img class="w-100 h-100 object-fit-cover" src="images/hero-img-C0b4IWtS.png" alt="">
+                                </div>
+                
+                                <div class="small-side-header d-flex align-items-center position-absolute rounded-3 px-3 py-2">
+                                    <i class="fa-solid fa-trophy color-limon me-2"></i>
+                                    <p class="mb-0">
+                                        Active Players <br>
+                                        <span>Players</span>
+                                    </p>
+                                </div>
+                
+                            </div>
+                
+                        </div>
+                    </div>
+                </header>
+
+                <main>
+                    <section class="games" id="our-games">
+                        <div class="container mt-5 mb-5">
+                            <article class="our-games-header text-center  p-3 ">
+                                <span class="lead position-relative color-limon">OUR GAMES</span>
+                                <h2 class="p-2">Our Latest Games</h2>
+                            </article>
+
+                            <div class="row">
+                                <div class="col-12">
+                                    <div id="carouselExample" class="carousel slide">
+                                        <div class="carousel-inner">
+                                    <div class="carousel-item active ">
+                                        <div class="row justify-content-center g-4 bg-black">
+                                    
+                                        
+                                        <div class="col-12 col-md-6 col-lg-4 ms-md-auto me-md-auto  ">
+                                            <div class="card text-bg-dark rounded-5">
+                                                                    <img src="images/latest-games-4-DCWGKdgP.png" class="card-img d-block" alt="">
+                                                            
+                                                                    <div class="overlay ">
+                                                                        <div class="overlay-head">
+                                                                            <span class="rounded-3 w-25 "><i class="fa-solid fa-trophy color-limon"></i>SPORTS</span>
+                                                                            <span class=" rounded-3 w-25"><i class="fa-solid fa-fire color-limon"></i>LEAGUE</span>
+                                                                        </div>
+                                                                        <div class="overlay-footer ">
+                                                                            <span>Epic Gaming League</span>
+                                                                        </div>
+                                                                    </div>
+                                            </div>
+                                                            
+                                        </div>
+
+                                        <div class="col-12 col-md-6 col-lg-4 ms-md-auto me-md-auto   ">
+                                            <div class="card text-bg-dark rounded-5">
+                                                <img src="images/latest-games-5-D0uhM4CW.png" class="card-img d-block" alt="">
+                                        
+                                                <div class="overlay ">
+                                                    <div class="overlay-head">
+                                                        <span class="rounded-3 w-25 "><i class="fa-solid fa-trophy color-limon"></i>SPORTS</span>
+                                                        <span class=" rounded-3 w-25"><i class="fa-solid fa-fire color-limon"></i>LEAGUE</span>
+                                                    </div>
+                                                    <div class="overlay-footer ">
+                                                        <span>Epic Gaming League</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        
+                                        </div>
+                                        <div class="col-12 col-md-6 col-lg-4 ms-md-auto me-md-auto   ">
+                                            <div class="card text-bg-dark rounded-5">
+                                                <img src="images/latest-games-6-CJaIm3nW.png" class="card-img d-block" alt="">
+                                        
+                                                <div class="overlay ">
+                                                    <div class="overlay-head">
+                                                        <span class="rounded-3 w-25 "><i class="fa-solid fa-trophy color-limon"></i>SPORTS</span>
+                                                        <span class=" rounded-3 w-25"><i class="fa-solid fa-fire color-limon"></i>LEAGUE</span>
+                                                    </div>
+                                                    <div class="overlay-footer ">
+                                                        <span>Epic Gaming League</span>
+                                                    </div>
+                                                </div>
+                                            </div>     
+                                        </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="carousel-item  ">
+                                        <div class="row justify-content-center g-4 bg-black">
+                                    
+                                    
+                                            <div class="col-12 col-md-6 col-lg-4 ms-md-auto me-md-auto   ">
+                                                <div class="card text-bg-dark rounded-5">
+                                                    <img src="images/latest-games-7-C9aSwQWa.png" class="card-img d-block" alt="">
+                                    
+                                                    <div class="overlay ">
+                                                        <div class="overlay-head">
+                                                            <span class="rounded-3 w-25 "><i class="fa-solid fa-trophy color-limon"></i>SPORTS</span>
+                                                            <span class=" rounded-3 w-25"><i class="fa-solid fa-fire color-limon"></i>LEAGUE</span>
+                                                        </div>
+                                                        <div class="overlay-footer ">
+                                                            <span>Epic Gaming League</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                    
+                                            </div>
+                                    
+                                            <div class="col-12 col-md-6 col-lg-4 ms-md-auto me-md-auto   ">
+                                                <div class="card text-bg-dark rounded-5">
+                                                    <img src="images/latest-games-8-CDS2WV4Q.png" class="card-img d-block" alt="">
+                                    
+                                                    <div class="overlay ">
+                                                        <div class="overlay-head">
+                                                            <span class="rounded-3 w-25 "><i class="fa-solid fa-trophy color-limon"></i>SPORTS</span>
+                                                            <span class=" rounded-3 w-25"><i class="fa-solid fa-fire color-limon"></i>LEAGUE</span>
+                                                        </div>
+                                                        <div class="overlay-footer ">
+                                                            <span>Epic Gaming League</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                    
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4 ms-md-auto me-md-auto   ">
+                                                <div class="card text-bg-dark rounded-5">
+                                                    <img src="images/latest-games-2-DcGt1MOH.png" class="card-img d-block" alt="">
+                                    
+                                                    <div class="overlay ">
+                                                        <div class="overlay-head">
+                                                            <span class="rounded-3 w-25 "><i class="fa-solid fa-trophy color-limon"></i>SPORTS</span>
+                                                            <span class=" rounded-3 w-25"><i class="fa-solid fa-fire color-limon"></i>LEAGUE</span>
+                                                        </div>
+                                                        <div class="overlay-footer ">
+                                                            <span>Epic Gaming League</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item  ">
+                                        <div class="row justify-content-center g-4 bg-black">
+                                    
+                                    
+                                            <div class="col-12 col-md-6 col-lg-4 ms-md-auto me-md-auto   ">
+                                                <div class="card text-bg-dark rounded-5">
+                                                    <img src="images/latest-games-3-3PuaZ95E.png" class="card-img d-block" alt="">
+                                    
+                                                    <div class="overlay ">
+                                                        <div class="overlay-head">
+                                                            <span class="rounded-3 w-25 "><i class="fa-solid fa-trophy color-limon"></i>SPORTS</span>
+                                                            <span class=" rounded-3 w-25"><i class="fa-solid fa-fire color-limon"></i>LEAGUE</span>
+                                                        </div>
+                                                        <div class="overlay-footer ">
+                                                            <span>Epic Gaming League</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                    
+                                            </div>
+                                    
+                                            <div class="col-12 col-md-6 col-lg-4 ms-md-auto me-md-auto   ">
+                                                <div class="card text-bg-dark rounded-5">
+                                                    <img src="images/latest-games-9-BhBeVXRH.png" class="card-img d-block" alt="">
+                                    
+                                                    <div class="overlay ">
+                                                        <div class="overlay-head">
+                                                            <span class="rounded-3 w-25 "><i class="fa-solid fa-trophy color-limon"></i>SPORTS</span>
+                                                            <span class=" rounded-3 w-25"><i class="fa-solid fa-fire color-limon"></i>LEAGUE</span>
+                                                        </div>
+                                                        <div class="overlay-footer ">
+                                                            <span>Epic Gaming League</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                    
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4 ms-md-auto me-md-auto   ">
+                                                <div class="card text-bg-dark rounded-5">
+                                                    <img src="images/latest-games-3-3PuaZ95E.png" class="card-img d-block" alt="">
+                                    
+                                                    <div class="overlay ">
+                                                        <div class="overlay-head">
+                                                            <span class="rounded-3 w-25 "><i class="fa-solid fa-trophy color-limon"></i>SPORTS</span>
+                                                            <span class=" rounded-3 w-25"><i class="fa-solid fa-fire color-limon"></i>LEAGUE</span>
+                                                        </div>
+                                                        <div class="overlay-footer ">
+                                                            <span>Epic Gaming League</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                    
+                                            </div>
+                                        </div>
+                                    </div>
+                                        </div>
+                                <div class="car-btn d-flex align-items-center justify-content-center  flex gap-3 ms-md-auto me-md-auto">
+                                    <div class="d-flex align-content-center justify-content-center gap-3">
+                                        <button class="carousel-control-prev position-static" type="button" data-bs-target="#carouselExample"
+                                            data-bs-slide="prev">
+                                            <i class="fa-solid fa-arrow-left  fs-4"></i>
+                                        </button>
+                                        <button class="carousel-control-next position-static" type="button" data-bs-target="#carouselExample"
+                                            data-bs-slide="next">
+                                            
+                                            <i class="fa-solid fa-arrow-right fs-4"></i>
+                                        </button>
+                                    </div>
+                                    <div class="show-all">
+                                        <button class="btn start px-4 py-3 bg-limon fw-bold">
+                                            Show All Games
+                                        </button>
+                                    </div>  
+                                </div>
+
+                                    </div>
+                                </div>
+                                
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="we-do" id="what-we-do">
+                      <div class="container mt-5 mb-5">
+                    <article class="our-games-header text-center  p-3 ">
+                        <span class="lead position-relative color-limon">WHAT WE DO</span>
+                        <h2 class="p-2">More Than Just Games</h2>
+                        <p class="special-we">We Build <span class="color-limon">Interactive</span> Journeys</p>
+                    </article>
+                    <div class="row g-3">
+                        
+                        <div class="col-6 col-md-6 col-lg-3">
+                            <div class=" card item  bg-dark d-flex flex-column justify-content-center align-items-center text-center">
+                                <i  class="fa-solid fa-desktop color-limon  "></i>
+                                <span>PC Game Development</span>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-6 col-lg-3">
+                            <div class=" card item w-100">
+                    
+                                <img class="h-100 object-fit-cover d-block" src="images/what-we-do-1-DuZnkwGW.png" alt="image">
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-6 col-lg-3">
+                            <div class=" card item  bg-dark d-flex flex-column justify-content-center align-items-center text-center">
+                                <i class="fa-solid fa-desktop color-limon  "></i>
+                                <span>PC Game Development</span>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-6 col-lg-3">
+                            <div class=" card item  bg-dark d-flex flex-column justify-content-center align-items-center text-center">
+                                <i class="fa-solid fa-desktop color-limon  "></i>
+                                <span>PC Game Development</span>
+                            </div>
+                        </div>
+
+                        <div class="col-6 col-md-6 col-lg-3">
+                            <div class=" card item  bg-dark d-flex flex-column justify-content-center align-items-center text-center">
+                                <i class="fa-solid fa-desktop color-limon  "></i>
+                                <span>PC Game Development</span>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-6 col-lg-3">
+                            <div class=" card item  bg-dark d-flex flex-column justify-content-center align-items-center text-center">
+                                <i class="fa-solid fa-desktop color-limon  "></i>
+                                <span>PC Game Development</span>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-6 col-lg-3">
+                            <div class=" card item w-100">
+                        
+                                <img class="h-100 object-fit-cover d-block" src="images/what-we-do-2-DVAo6agz.png" alt="">
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-6 col-lg-3">
+                            <div class=" card item  bg-dark d-flex flex-column justify-content-center align-items-center text-center">
+                                <i class="fa-solid fa-desktop color-limon  "></i>
+                                <span>PC Game Development</span>
+                            </div>
+                        </div>
+            
+
+                 
+
+                      </div>
+                      </div>
+                    </section>
+
+                    <section class="mt-5 mb-5">
+                    <div class="infintiy mt-5 mb-5">
+                    <div class="infinities mt-5 ">
+                    
+                        <div class="track">
+                    
+                    
+                            <div class="group">
+                                <div class="img-car">
+                                    <img src="images/logo-7-DSTdzFnp.jpg" alt="">
+                                </div>
+                                <div class="img-car">
+                                    <img src="images/logo-3-CczztP90.jpg" alt="">
+                                </div>
+                                <div class="img-car">
+                                    <img src="images/logo-4-CqgtpirC.jpg" alt="">
+                                </div>
+                                <div class="img-car">
+                                    <img src="images/logo-1-ByM-Sex8.jpg" alt="">
+                                </div>
+                                <div class="img-car">
+                                    <img src="images/logo-2-0gIktwSm.jpg" alt="">
+                                </div>
+                                <div class="img-car">
+                                    <img src="images/logo-7-DSTdzFnp.jpg" alt="">
+                                </div>
+                                <div class="img-car">
+                                    <img src="images/logo-3-CczztP90.jpg" alt="">
+                                </div>
+                                <div class="img-car">
+                                    <img src="images/logo-4-CqgtpirC.jpg" alt="">
+                                </div>
+                                <div class="img-car">
+                                    <img src="images/logo-1-ByM-Sex8.jpg" alt="">
+                                </div>
+                                <div class="img-car">
+                                    <img src="images/logo-2-0gIktwSm.jpg" alt="">
+                                </div>
+                            </div>
+                    
+                    
+                            <div class="group" aria-hidden="true">
+                                <div class="img-car">
+                                    <img src="images/logo-9-btJ2eZYX.jpg" alt="">
+                                </div>
+                                <div class="img-car">
+                                    <img src="images/logo-10-DlvZwrGv.jpg" alt="">
+                                </div>
+                                <div class="img-car">
+                                    <img src="images/logo-9-btJ2eZYX.jpg" alt="">
+                                </div>
+                                <div class="img-car">
+                                    <img src="images/logo-3-CczztP90.jpg" alt="">
+                                </div>
+                                <div class="img-car">
+                                    <img src="images/logo-5-DFypfU0k.jpg" alt="">
+                                </div>
+                                <div class="img-car">
+                                    <img src="images/logo-7-DSTdzFnp.jpg" alt="">
+                                </div>
+                                <div class="img-car">
+                                    <img src="images/logo-3-CczztP90.jpg" alt="">
+                                </div>
+                                <div class="img-car">
+                                    <img src="images/logo-4-CqgtpirC.jpg" alt="">
+                                </div>
+                                <div class="img-car">
+                                    <img src="images/logo-1-ByM-Sex8.jpg" alt="">
+                                </div>
+                                <div class="img-car">
+                                    <img src="images/logo-2-0gIktwSm.jpg" alt="">
+                                </div>
+                            </div>
+                    
+                        </div>
+                    </div>
+                    <div class="infinities mt-2 mb-5">
+                                
+                    <div class="track two">          
+                    <div class="group">
+                                            <div class="img-car">
+                                                <img src="images/logo-7-DSTdzFnp.jpg" alt="">
+                                            </div>
+                                            <div class="img-car">
+                                                <img src="images/logo-3-CczztP90.jpg" alt="">
+                                            </div>
+                                            <div class="img-car">
+                                                <img src="images/logo-4-CqgtpirC.jpg" alt="">
+                                            </div>
+                                            <div class="img-car">
+                                                <img src="images/logo-1-ByM-Sex8.jpg" alt="">
+                                            </div>
+                                            <div class="img-car">
+                                                <img src="images/logo-2-0gIktwSm.jpg" alt="">
+                                            </div>
+                                            <div class="img-car">
+                                                <img src="images/logo-7-DSTdzFnp.jpg" alt="">
+                                            </div>
+                                            <div class="img-car">
+                                                <img src="images/logo-3-CczztP90.jpg" alt="">
+                                            </div>
+                                            <div class="img-car">
+                                                <img src="images/logo-4-CqgtpirC.jpg" alt="">
+                                            </div>
+                                            <div class="img-car">
+                                                <img src="images/logo-1-ByM-Sex8.jpg" alt="">
+                                            </div>
+                                            <div class="img-car">
+                                                <img src="images/logo-2-0gIktwSm.jpg" alt="">
+                                            </div>
+                    </div>           
+                    <div class="group" aria-hidden="true">
+                                            <div class="img-car">
+                                                <img src="images/logo-9-btJ2eZYX.jpg" alt="">
+                                            </div>
+                                            <div class="img-car">
+                                                <img src="images/logo-10-DlvZwrGv.jpg" alt="">
+                                            </div>
+                                            <div class="img-car">
+                                                <img src="images/logo-9-btJ2eZYX.jpg" alt="">
+                                            </div>
+                                            <div class="img-car">
+                                                <img src="images/logo-3-CczztP90.jpg" alt="">
+                                            </div>
+                                            <div class="img-car">
+                                                <img src="images/logo-5-DFypfU0k.jpg" alt="">
+                                            </div>
+                                            <div class="img-car">
+                                                <img src="images/logo-7-DSTdzFnp.jpg" alt="">
+                                            </div>
+                                            <div class="img-car">
+                                                <img src="images/logo-3-CczztP90.jpg" alt="">
+                                            </div>
+                                            <div class="img-car">
+                                                <img src="images/logo-4-CqgtpirC.jpg" alt="">
+                                            </div>
+                                            <div class="img-car">
+                                                <img src="images/logo-1-ByM-Sex8.jpg" alt="">
+                                            </div>
+                                            <div class="img-car">
+                                                <img src="images/logo-2-0gIktwSm.jpg" alt="">
+                                            </div>
+                    </div>
+                                
+                    </div>
+                    </div>
+                    </div>
+                    </section>
+
+
+
+                     <section class="our-team" id="our-team">
+                      <div class="container mt-5 mb-5">
+                    <article class="our-games-header text-center  p-3 ">
+                        <span class="lead position-relative color-limon">OUR TEAM</span>
+                        <h2 class="p-2">Our Best Team Members</h2>
+                        <p class="lead fw-bold text-secondary">Meet the professional gamers and experts behind our success</p>
+                    </article>
+                    <div class="row g-3">
+                        
+
+                        <div class="col-12 col-md-12 col-lg-3 ms-md-auto me-md-auto">
+                            <div class=" card team w-100">
+                    
+                                <img class="h-100 w-100 object-fit-cover d-block" src="images/avatar-8-DlHfYIx6.png" alt="">
+                                <div class="overlay position-absolute ">
+                                    <div class="overlay-side ">
+                                        <span class="rounded-3 w-25 color-limon ">vern</span>
+                                
+                                    </div>
+                                    <div class="overlay-footer ">
+                                        <span class=" fw-bold text-light">Ryan Miller</span>
+                                        <br>
+                                        <span class="fw-light color-limon">Pro Player-Apex Legends</span>
+                                        <br>
+                                        <span class="fw-lighter text-secondary">Operations Lead</span>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-12 col-lg-3 ms-md-auto me-md-auto">
+                            <div class=" card team h-100">
+                        
+                                <img class="h-100 object-fit-cover d-block" src="images/avatar-1-Bk0fx3lX.png" alt="">
+                                <div class="overlay position-absolute ">
+                                    <div class="overlay-side ">
+                                        <span class="rounded-3 w-25 color-limon ">vern</span>
+                                
+                                    </div>
+                                    <div class="overlay-footer ">
+                                        <span class=" fw-bold text-light">Ryan Miller</span>
+                                        <br>
+                                        <span class="fw-light color-limon">Pro Player-Apex Legends</span>
+                                        <br>
+                                        <span class="fw-bold text-secondary">Operations Lead</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-12 col-lg-3 ms-md-auto me-md-auto">
+                            <div class=" card team h-100">
+                        
+                                <img class="h-100 object-fit-cover d-block" src="images/avatar-2-DSM5R69_.png" alt="">
+                                <div class="overlay position-absolute ">
+                                    <div class="overlay-side ">
+                                        <span class="rounded-3 w-25 color-limon ">vern</span>
+                                
+                                    </div>
+                                    <div class="overlay-footer ">
+                                        <span class=" fw-bold text-light">Ryan Miller</span>
+                                        <br>
+                                        <span class="fw-light color-limon">Pro Player-Apex Legends</span>
+                                        <br>
+                                        <span class="fw-lighter text-secondary">Operations Lead</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-12 col-lg-3 ms-md-auto me-md-auto">
+                            <div class=" card team h-100">
+                        
+                                <img class="h-100 object-fit-cover d-block" src="images/avatar-3-CISh2V2J.png" alt="">
+                                <div class="overlay position-absolute ">
+                                    <div class="overlay-side ">
+                                        <span class="rounded-3 w-25 color-limon ">vern</span>
+                                
+                                    </div>
+                                    <div class="overlay-footer ">
+                                        <span class=" fw-bold text-light">Ryan Miller</span>
+                                        <br>
+                                        <span class="fw-light color-limon">Pro Player-Apex Legends</span>
+                                        <br>
+                                        <span class="fw-lighter text-secondary">Operations Lead</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-12 col-lg-3 ms-md-auto me-md-auto">
+                            <div class=" card team h-100">
+                        
+                                <img class="h-100 object-fit-cover d-block" src="images/avatar-4-BCbP093U.png" alt="">
+                                <div class="overlay position-absolute ">
+                                    <div class="overlay-side ">
+                                        <span class="rounded-3 w-25 color-limon ">vern</span>
+                                
+                                    </div>
+                                    <div class="overlay-footer ">
+                                        <span class=" fw-bold text-light">Ryan Miller</span>
+                                        <br>
+                                        <span class="fw-light color-limon">Pro Player-Apex Legends</span>
+                                        <br>
+                                        <span class="fw-lighter text-secondary">Operations Lead</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-12 col-lg-3 ms-md-auto me-md-auto">
+                            <div class=" card team h-100">
+                        
+                                <img class="h-100 object-fit-cover d-block" src="images/avatar-5-CKJm2Bjf.png" alt="">
+                                <div class="overlay position-absolute ">
+                                    <div class="overlay-side ">
+                                        <span class="rounded-3 w-25 color-limon ">vern</span>
+                                
+                                    </div>
+                                    <div class="overlay-footer ">
+                                        <span class=" fw-bold text-light">Ryan Miller</span>
+                                        <br>
+                                        <span class="fw-light color-limon">Pro Player-Apex Legends</span>
+                                        <br>
+                                        <span class="fw-lighter text-secondary">Operations Lead</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-12 col-lg-3 ms-md-auto me-md-auto">
+                            <div class=" card team h-100">
+                        
+                                <img class="h-100 object-fit-cover d-block" src="images/avatar-6-BC4VdJS3.png" alt="">
+                                <div class="overlay position-absolute ">
+                                    <div class="overlay-side ">
+                                        <span class="rounded-3 w-25 color-limon ">vern</span>
+                                
+                                    </div>
+                                    <div class="overlay-footer ">
+                                        <span class=" fw-bold text-light">Ryan Miller</span>
+                                        <br>
+                                        <span class="fw-light color-limon">Pro Player-Apex Legends</span>
+                                        <br>
+                                        <span class="fw-lighter text-secondary">Operations Lead</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-12 col-lg-3 ms-md-auto me-md-auto">
+                            <div class=" card team h-100 position-relative">
+                        
+                                <img class="h-100 object-fit-cover d-block" src="images/avatar-7-B1LKlfbK.png" alt="">
+                                <div class="overlay position-absolute ">
+                                    <div class="overlay-side ">
+                                        <span class="rounded-3 w-25 color-limon ">vern</span>
+                                        
+                                    </div>
+                                    <div class="overlay-footer ">
+                                        <span class=" fw-bold text-light">Ryan Miller</span>
+                                        <br>
+                                        <span class="fw-light color-limon">Pro Player-Apex Legends</span>
+                                        <br>
+                                        <span class="fw-lighter text-secondary">Operations Lead</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                    </section>
+                    <section style="background-color:rgb(14,19,30)  ;" class="mt-5" id="contact">
+                        <div class="container mt-5 mb-5" id="contact">
+                            <article class="our-games-header text-center  p-3 ">
+                                <span class="lead position-relative color-limon">CONTACT US</span>
+                                <h2 class="p-2">Get In Touch</h2>
+                                <p class="lead fw-bold text-secondary">Have questions or need support? We're here to help!</p>
+                            </article>
+                            <div class="row w-100 d-flex m-1 align-items-center g-2">
+                            <div class=" col-12 col-lg-6 text-center text-lg-start ">
+                                <div class="contact-item d-flex align-items-center gap-4 p-4 rounded-3">
+                                    <i class="fa-solid fa-location-dot" style="color: black;"></i>
+                                    <p class="">
+                                        Our Location <br>
+                                        <span>123 Gaming Street, Esports City, EC 12345</span>
+                                    </p>
+                                </div>
+                                <div class="contact-item d-flex align-items-center gap-4 p-4 rounded-3">
+                                    <i class="fa-solid fa-phone" style="color: rgb(0, 0, 0);"></i>
+                                    <p class="">
+                                        Phone Number <br>
+                                        <span>+1 (555) 123-4567</span>
+                                    </p>
+                                </div>
+                                <div class="contact-item d-flex align-items-center gap-4 p-4 rounded-3">
+                                    <i class="fa-solid fa-envelope" style="color: rgb(0, 0, 0);"></i>
+                                    <p class="">
+                                    Email Address  <br>
+                                        <span >contact@gamearena.com</span>
+                                    </p>
+                                </div>
+                                <div class="contact-item special p-4 rounded-3">
+                                   
+                                      <h3 class="fw-bold p-1">Join Our Community</h3>
+                                      <span class="text-secondary p-2">Connect with us on social media for the latest updates</span>
+                                      <div class="social-icons d-flex justify-content-lg-start mt-2 align-content-center">
+                                        <a href=""><i class="fa-brands fa-youtube m-1"></i></a>
+                                        <a href=""><i class="fa-brands fa-x-twitter m-1"></i></a>
+                                        <a href=""><i class="fa-brands fa-discord m-1"></i></a>
+                                        <a href=""><i class="fa-brands fa-instagram m-1"></i></a>
+                                      </div>
+                                   
+                                </div>
+
+                              
+                            </div>
+                                <div class="contact-side col-12 col-lg-6 min-vh-100 rounded-3 ">
+                                    <h3 class="pt-3 ps-4">Send us a Message . . .</h3>
+                                    <div class="contact-form border-bottom border-dark  ">
+                                        <form class="row g-4 m-2">
+                                        
+                                            
+                                            <div class="col-md-6">
+                                                <label for="firstName" class="form-label text-light">First Name</label>
+                                                <input type="text" class="form-control" id="firstName" placeholder="Your first Name" required>
+                                            </div>
+                                        
+                                            
+                                            <div class="col-md-6">
+                                                <label for="lastName" class="form-label text-light">Last Name</label>
+                                                <input type="text" class="form-control" id="lastName" placeholder="Your last Name" required>
+                                            </div>
+                                        
+                                            
+                                            <div class="col-12">
+                                                <label for="email" class="form-label text-light">Email Address</label>
+                                                <input type="email" class="form-control" id="email" placeholder="your.email@email.com" required>
+                                            </div>
+                                        
+                                            
+                                            <div class="col-12">
+                                                <label for="topic" class="form-label text-light">Subject</label>
+                                                <select id="topic" class="form-select">
+                                                    <option selected value="5" >General Inquiry</option>
+                                                    <option value="1">Tournament Support</option>
+                                                    <option value="2">Technical issue</option>
+                                                    <option value="3">Partner ship</option>
+                                                    <option value="4">Media Request</option>
+
+                                                </select>
+                                            </div>
+                                        
+                                        
+                                            <div class="col-12">
+                                                    <label for="message" class="form-label text-light">Massage</label>
+                                                <div class="form-floating">
+                                    
+                                                    <textarea class="form-control" placeholder="Leave a comment here" id="message" style="height: 100px"
+                                                        required>
+                                                    </textarea>
+                                                    <label for="message">Tell us how can we help you ...</label>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-12">
+                                                <div class="form-check">
+                                                    <input class="form-check-input " type="checkbox" id="agree">
+                                                    <label class="form-check-label text-light" for="agree">
+                                                        Subscribe to our newsletter for gaming updates
+                                                    </label>
+                                                </div>
+                                            </div>
+                                            <div class="col-12">
+                                                <button type="submit" class="btn form-button bg-limon fw-bold p-2 w-100">
+                                                    Send Message
+                                                </button>
+                                            </div>
+                                        
+                                        </form>
+                                    </div>
+                                    <div class="contact-form-footer p-2 text-center  d-flex justify-content-around align-content-center">
+                                        <p class="fw-bold color-limon">24/7 <br>
+                                        <span class="fw-light text-light">Support Available</span></p>
+                                        <p class="fw-bold color-limon"><1hr <br>
+                                            <span class="fw-light text-light">Average Response</span>
+                                        </p>
+                                        
+
+                                    </div>
+                                
+
+
+                                </div>
+                        
+                            </div>
+                        </div>
+                        </div>
+                    </section>
+                </main>
+
+                <footer>
+                    <div class="container">
+                        <div class="row g-3 ">
+                            <div class="footer-main col-12 col-md-12 col-lg-3 ms-md-auto me-md-auto ">
+                                <h5 class="offcanvas-title color-limon" id="offcanvasNavbarLabel"><a class="navbar-brand  " href="#home"><i
+                                            class="fa-solid fa-gamepad""></i> GameArena</a></h5>
+                                <p>The ultimate destination for competitive gaming, esports tournaments, and gaming community.</p>
+
+                                <div class="footer-icons d-flex justify-content-lg-start mt-2 ">
+                                    <a href=""><i class="fa-brands fa-youtube m-1"></i></a>
+                                    <a href=""><i class="fa-brands fa-x-twitter m-1"></i></a>
+                                    <a href=""><i class="fa-brands fa-discord m-1"></i></a>
+                                    <a href=""><i class="fa-brands fa-instagram m-1"></i></a>
+                                    <a href=""><i class="fa-brands fa-facebook m-1"></i></a>
+                                </div>
+                            </div>
+
+                                <div class="footer-links col-12 col-md-12 col-lg-3 ms-md-auto me-md-auto ">
+                                    <h3 class="ps-4">Games</h3>
+                                    <ul>
+                                        <li><a href="">VALORANT</a></li>
+                                        <li><a href="">League of Legends</a></li>
+                                        <li><a href="">CS:GO</a></li>
+                                        <li><a href="">Apex Legends</a></li>
+                                        <li><a href="">Dota 2</a></li>
+                                    </ul>
+                                </div>
+                                <div class="footer-links col-12 col-md-12 col-lg-3  ">
+                                    <h3>Tournaments</h3>
+                                    <ul>
+                                        <li><a href="">Upcoming Events</a></li>
+                                        <li><a href="">Live Matches</a></li>
+                                        <li><a href="">Results</a></li>
+                                        <li><a href="">Ranking</a></li>
+                                        <li><a href="">schedule</a></li>
+                                    </ul>
+                                </div>
+                                <div class="footer-links col-12 col-md-12 col-lg-3  ">
+                                    <h3 class="ps-3">support</h3>
+                                    <ul class="">
+                                        <li><a href="">Help center</a></li>
+                                        <li><a href="">Contact Us</a></li>
+                                        <li><a href="">Bug Reports</a></li>
+                                        <li><a href="">Feature Request</a></li>
+                                        <li><a href="">Community Guidelines</a></li>
+                                    </ul>
+                                </div>
+
+                                </div>
+                                   
+                          
+                        </div>
+                    
+                
+
+                </footer>
+
+
+
+
+
+
+
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    
+</body>
+</html>
